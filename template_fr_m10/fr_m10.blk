@@ -1,0 +1,30 @@
+name:t="user"
+
+replace_tex{
+  from:t="us_camo_olive*"
+  to:t="fr_camo_vert_olive_arme.tga"
+}
+
+set_tex{
+  from:t="m10_wolverine_body_c*"
+  to:t="m10_wolverine_body.tga"
+  param:t="camo_skin_tex"
+}
+
+set_tex{
+  from:t="m10_wolverine_turret_c*"
+  to:t="m10_wolverine_turret.tga"
+  param:t="camo_skin_tex"
+}
+
+set_tex{
+  from:t="mg_browning_m2hb_mount_c*"
+  to:t="mg_browning_m2hb_mount.tga"
+  param:t="camo_skin_tex"
+}
+
+set_tex{
+  from:t="attch_sherman_track_c*"
+  to:t="attch_sherman_track.tga"
+  param:t="camo_skin_tex"
+}
